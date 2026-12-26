@@ -9,7 +9,7 @@ test("exports the SCOPE-Bench project page", async () => {
   assert.match(html, /SCOPE-Bench/);
   assert.match(html, /Rethinking the attention economy/i);
   assert.match(html, /Content Depth Score/);
-  assert.match(html, /Accepted to ICLR 2027/);
+  assert.match(html, /<span>ICLR 2027<\/span>/);
   assert.match(html, /taking our <em>attention<\/em>/);
   assert.match(html, /huggingface\.co\/datasets\/LiweiDeng\/SCOPE-Bench/);
   assert.match(html, /A natural extension of the current attention-centric recommendation system/);

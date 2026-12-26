@@ -84,7 +84,7 @@ export default function Home() {
       <main id="top">
         <section className="hero">
           <div className="wrap">
-            <p className="badge"><span>SCOPE-Bench</span><span>Accepted to ICLR 2027</span></p>
+            <p className="badge"><span>SCOPE-Bench</span><span>ICLR 2027</span></p>
             <h1>Content Depth Matters in Short-Video Recommendation</h1>
             <p className="subtitle">Rethinking the Attention Economy</p>
             <p className="authors">
